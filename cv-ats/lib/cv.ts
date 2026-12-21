@@ -139,7 +139,7 @@ export const EJEMPLOS_BULLETS: { rol: string; bullets: string[] }[] = [
   },
   {
     rol: "Atención al cliente",
-    bullets: ["Resolví el 92% de los reclamos en el primer contacto", "Capacité a 8 nuevos ingresos en el uso del sistema de tickets", "Redujo el tiempo medio de respuesta de 24 a 6 horas"],
+    bullets: ["Resolví el 92% de los reclamos en el primer contacto", "Capacité a 8 nuevos ingresos en el uso del sistema de tickets", "Reduje el tiempo medio de respuesta de 24 a 6 horas"],
   },
 ];
 

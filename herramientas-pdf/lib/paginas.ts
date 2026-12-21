@@ -58,7 +58,7 @@ export const PAGINAS: Record<PaginaPdf["slug"], PaginaPdf> = {
     ],
     article: [
       "Esta herramienta convierte cada página en una imagen JPEG y arma un PDF nuevo. Funciona muy bien con escaneos y PDF llenos de fotos, y logra reducciones grandes.",
-      "La contracara: el PDF resultante ya no tiene texto seleccionable ni buscable, porque las páginas pasan a ser imágenes. Si necesitás conservar el texto, usá la calidad «alta» o probá con otra herramienta.",
+      "La contracara: el PDF resultante ya no tiene texto seleccionable ni buscable, porque las páginas pasan a ser imágenes. Si necesitás conservar el texto, no uses esta herramienta con ese archivo: dividir, unir o rotar no tocan el texto.",
     ],
     faqs: [
       faqPrivacidad,
